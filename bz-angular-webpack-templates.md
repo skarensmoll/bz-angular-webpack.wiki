@@ -37,7 +37,7 @@ Making use of a terminal, go to the folder where the template project will be ho
 Now that you have the template project installed, you are ready to browse on it, opening the auto-generated file called  Index.html.
 
 
-**Creating a custom directive template**
+### Creating a custom directive template
 
 On the folder where the directive template will be installed and execute the following line :
 
