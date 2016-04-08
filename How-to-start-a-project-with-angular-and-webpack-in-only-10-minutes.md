@@ -1,4 +1,4 @@
-During the development of Run Cloud web site , was implemented an architecture on the front side , so that working  and achieving the best possible way to maintain and interactive with all components.
+# During the development of Run Cloud web site , was implemented an architecture on the front side , so that working  and achieving the best possible way to maintain and interactive with all components.
 
 Therefore, based on Component-Based AngularJs Directives Architecture  there were developed some common templates which can be used not only at the beginning of a project as a basic guide of this architecture, but also during the development of a web application making use of a directive templates.
 
@@ -63,4 +63,4 @@ Finally  , you only need to run webpack again and take advantage of this new dir
 > `\projectFolder\WebContent> webpack`
 
 
-Authors:  Karen Niño , Ivan Taimal
+_### Authors:  Karen Niño , Ivan Taimal_
