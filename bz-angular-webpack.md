@@ -1,5 +1,3 @@
-## Do you want to start a project with angular and webpack in only 10 minutes?
-
 Based on Component-Based AngularJs Directives Architecture  there were developed some common templates which can be used not only at the beginning of a project as a basic guide of this architecture, but also during the development of a web application making use of a directive templates.
 
 ## Available templates:
